@@ -1,0 +1,13 @@
+# Node (React)
+node_modules/
+build/
+dist/
+.env
+
+# PHP
+vendor/
+.env
+*.log
+
+# OS
+.DS_Store
